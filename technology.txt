@@ -1,0 +1,5 @@
+Technology can aid forest management through:
+- Remote sensing
+- GIS mapping
+- Drones
+- AI monitoring
